@@ -1,0 +1,1 @@
+_Before purchasing Moviesy premium content, make sure you connect to a good wifi bandwidth router._
