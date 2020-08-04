@@ -22,7 +22,7 @@ The purchasing procedure is simple and easy to understand. Still, if you've any 
 
 <img src="https://androdevkit.files.wordpress.com/2020/08/pay3.png" width="320px"/>
 
-- You've completed your purchase but there is still one last step remaining i.e activating your account. So in order to do it, open Moviesy app and go to _Library > Get Premium > and click on **Purchase** button_.
+- You've completed your purchase but there is still one last step remaining i.e activating your account. So in order to do it, open Moviesy app _drawer menu > **Premium** > Purchase_.
 
 ## FAQs
 
