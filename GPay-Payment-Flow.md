@@ -1,6 +1,6 @@
 _Before purchasing Moviesy premium content, make sure you connect to a good wifi bandwidth router._
 
-The purchasing procedure is simple and easy to understand. Still, if you've any problem or difficulty feel free to contact me over [email](mailto:developerkp16@gmail.com).
+The purchasing procedure is simple and easy to understand. Still, if you've any problem or difficulty feel free to contact me over my [email](mailto:developerkp16@gmail.com).
 
 ## Working Through
 
@@ -14,11 +14,11 @@ The purchasing procedure is simple and easy to understand. Still, if you've any 
 
 <img src="https://androdevkit.files.wordpress.com/2020/08/pay0-1.png" height="170px"/>
 
-0 Complete the payment by clicking on **1-TAP BUY** (_This is just a one-time payment, you will not be charged after this_).
+- Complete the payment by clicking on **1-TAP BUY** (_This is just a one-time payment, you will not be charged after this_).
 
 <img src="https://androdevkit.files.wordpress.com/2020/08/pay1.png" width="320px"/>
 
-- **Here** comes the important part, once your payment is done you will get a message like this below. As you see it shows your order Id, date of purchase (DOP) and state. It also saves your payment details in your Internal storage for future use. Press **OK** to close the dialog.
+- **Here** comes the important part, once your payment is done you will get a message like this below. As you see it shows your order Id, date of purchase (DOP), and state. It also saves your payment details in your Internal storage for future use. Press **OK** to close the dialog.
 
 <img src="https://androdevkit.files.wordpress.com/2020/08/pay3.png" width="320px"/>
 
@@ -30,18 +30,30 @@ The purchasing procedure is simple and easy to understand. Still, if you've any 
 
 If such a case, instead of direct messaging me follow these steps!
 
-* In YTPlayer go to Library > Settings > Account key. Tap on it and select the account from which you've made the payment.
-* The option will change and will start showing a unique key value instead. Click again to copy it to clipboard!
-* Send me an email using the following template as it is...
+- In **Moviesy** app, go to _Settings > Account > Send a purchase report_.
+
+<img src="https://androdevkit.files.wordpress.com/2020/08/screenshot_1596524281.png" width="250px"/>
+
+- This will automatically let you send an email to me with all the details needed to activate your premium _(If in case this options says **no purchase found** even if your payment has completed successfully, [read here](https://github.com/KaustubhPatange/Moviesy/wiki/GPay-Payment-Flow/_edit#q-send-purchase-report-option-not-working))_.
+- I will quickly reply to you as I see your email (if a verified purchase). Once you get my reply click again on the Purchase button in the app and your premium will be unlocked.
+
+### Q. "Send purchase report" option not working
+
+- In **Moviesy** app, go to _Settings > Account > Account Info_. Tap on it.
+- Select the account from which you made've the purchase in the PayMe app.
+- It will now show some information related to your account, copy it, and follow the next step.
+- Send an email to me using the following template along with the account information you got from the above step.
 
 ```
 To: developerkp16@gmail.com
 
 Subject: YTPlayer payment error (G-Pay)
 
-Message: 
+Message:
 I purchased premium content from your app but it's still not activated yet!
-Account key: _paste-unique-key-here_
-Order Id: _your-GPay-order-Id (eg: GPA-123-45678***)_ 
+Email: _email-through-which-your-purchased_
+Account key: _account-key-generated-from-above-step_
+Order Id: _your-GPay-order-Id (eg: GPA-123-45678***)_
 ```
-* I will quickly reply to you as I see your email (if a verified purchase). Once you get my reply click again on the Purchase button in App and you will notice your premium content is activated!
+
+- I will quickly reply to you as I see your email (if a verified purchase). Once you get my reply click again on the Purchase button in the app and your premium will be unlocked.
