@@ -13,7 +13,7 @@ git clone https://github.com/KaustubhPatange/Moviesy.git
 - Due to IAP, some modules within the project are hidden which will make your build fail. But there is a `tar.gz` file that contains the skeleton structure of those files.
 
 ```
-tar -xvzf art/module.tar.gz
+cd Moviesy && tar -xvzf art/module.tar.gz
 ```
 
 - Run the build with the IDE or via Gradle.
