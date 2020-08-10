@@ -19,5 +19,5 @@ cd Moviesy && tar -xvzf art/module.tar.gz
 - Run the build with the IDE or via Gradle.
 
 ```
-./gradlew build
+./gradlew app:assembleDebug
 ```
