@@ -2,7 +2,7 @@
 
 ### Wait what?
 
-Although this app is built using [Architecture Components](), there are some patterns that are implemented in the wrong way. Some of them are listed below: 
+Although this app is built using [Architecture Components](https://developer.android.com/topic/libraries/architecture), there are some patterns that are implemented in the wrong way. Some of them are listed below: 
 
 - There is no `sealed class Result<T>` which should be used to along with viewModel to present changes to UI.
 - Lot's of unnecessary switching to different `Dispatchers` for doing different jobs.
