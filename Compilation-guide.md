@@ -16,6 +16,13 @@ git clone https://github.com/KaustubhPatange/Moviesy.git
 cd Moviesy && tar -xvzf art/module.tar.gz
 ```
 
+- Add the following property to your local.properties file
+
+```
+tmdb_api_key = YOUR_API_KEY
+```
+If you don't have tmdb api key you can create new key from [here](https://developers.themoviedb.org/3/getting-started/introduction)
+
 - Run the build with the IDE or via Gradle.
 
 ```
