@@ -4,7 +4,7 @@ The purchasing procedure is simple and easy to understand. Still, if you've any 
 
 ## Working Through
 
-- First you need to install an external application **[PayMe](https://play.google.com/store/apps/details?id=com.kpstv.demopay)** from Google Play Store (_This is my personal product selling app from which user can view and buy my other products. **Moviesy** is a part of it_).
+- First, you need to install an external application **[PayMe](https://play.google.com/store/apps/details?id=com.kpstv.demopay)** from Google Play Store (_This is my product selling app from which user can view and buy my other products. **Moviesy** is a part of it_).
 
 <a target="_blank" href="https://play.google.com/store/apps/details?id=com.kpstv.demopay"><img height="60px" src="https://www.bing.com/th?id=OIP.aKVynFHWIEFwPyELkAdswQHaCS&pid=Api&rs=1"/></a>
 
@@ -22,7 +22,7 @@ The purchasing procedure is simple and easy to understand. Still, if you've any 
 
 <img src="https://androdevkit.files.wordpress.com/2020/08/pay3.png" width="320px"/>
 
-- You've completed your purchase but there is still one last step remaining i.e activating your account. So in order to do it, open Moviesy app _drawer menu > **Premium** > Purchase_.
+- You've completed your purchase but there is still one last step remaining i.e activating your account. So to do it, open Moviesy app _drawer menu > **Premium** > Purchase_.
 
 ## FAQs
 
@@ -34,13 +34,14 @@ If such a case, instead of direct messaging me follow these steps!
 
 <img src="https://androdevkit.files.wordpress.com/2020/08/screenshot_1596524281.png" width="250px"/>
 
-- This will automatically let you send an email to me with all the details needed to activate your premium _(If in case this options says **no purchase found** even if your payment has completed successfully, [read here](https://github.com/KaustubhPatange/Moviesy/wiki/GPay-Payment-Flow#q-send-purchase-report-option-not-working))_.
-- I will quickly reply to you as I see your email (if a verified purchase). Once you get my reply click again on the Purchase button in the app and your premium will be unlocked.
+- This will automatically let you send an email to me with all the details needed to activate your premium _(If in case this option says **no purchase found** even if your payment has completed successfully, [read here](https://github.com/KaustubhPatange/Moviesy/wiki/GPay-Payment-Flow#q-send-purchase-report-option-not-working))_.
+- I will quickly reply to you as I see your email (if a verified purchase). 
+- Once you get my reply open the app again your premium should be activated within a few seconds. If not, then click again on the Purchase button > PayPal (select this even if you opt for GPay) > Select your account and your premium will be unlocked.
 
 ### Q. "Send purchase report" option not working
 
 - In **Moviesy** app, go to _Settings > Account > Account Info_. Tap on it.
-- Select the account from which you made've the purchase in the PayMe app.
+- Select the account from which you've made the purchase in the PayMe app.
 - It will now show some information related to your account, copy it, and follow the next step.
 - Send an email to me using the following template along with the account information you got from the above step.
 
