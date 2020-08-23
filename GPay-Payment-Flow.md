@@ -26,7 +26,7 @@ The purchasing procedure is simple and easy to understand. Still, if you've any 
 
 ## FAQs
 
-### Q. Payment done, premium not activated (G-Pay)
+### Q. Payment done, premium not activated
 
 If such a case, instead of direct messaging me follow these steps!
 
@@ -48,7 +48,7 @@ If such a case, instead of direct messaging me follow these steps!
 ```
 To: developerkp16@gmail.com
 
-Subject: YTPlayer payment error (G-Pay)
+Subject: Moviesy payment error
 
 Message:
 I purchased premium content from your app but it's still not activated yet!
