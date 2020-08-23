@@ -1,6 +1,6 @@
 ### Q. Payment done, premium not activated (PayPal)
 
-Read this question
+Read this [answer](#q-send-purchase-report-option-not-working).
 
 ### Q. Payment done, premium not activated (GPay)
 
