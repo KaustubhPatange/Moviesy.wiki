@@ -30,7 +30,7 @@ Message:
 I purchased premium content from your app but it's still not activated yet!
 Email: _email-through-which-your-purchased_
 Account key: _account-key-generated-from-above-step_
-Order Id: _your-GPay-order-Id (eg: GPA-123-45678***)_
+Order Id (for g-pay): _your-GPay-order-Id (eg: GPA-123-45678***)_
 ```
 
 - I will quickly reply to you as I see your email (if a verified purchase). Once you get my reply click again on the Purchase button in the app and your premium will be unlocked.
