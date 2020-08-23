@@ -17,11 +17,13 @@ cd Moviesy && tar -xvzf art/module.tar.gz
 ```
 
 - Add the following property to your local.properties file
+  - Don't have TMDB API key you can create a new key from [here](https://developers.themoviedb.org/3/getting-started/introduction).
 
 ```
 tmdb_api_key = YOUR_API_KEY
+interstitial_ad_id=ca-app-pub-1164424526503510/1732829085
+google_client_id_web=435629223453-334va4o5jqkpqpqe6uuooqbgmaoo7c59.apps.googleusercontent.com
 ```
-If you don't have tmdb api key you can create new key from [here](https://developers.themoviedb.org/3/getting-started/introduction)
 
 - Run the build with the IDE or via Gradle.
 
