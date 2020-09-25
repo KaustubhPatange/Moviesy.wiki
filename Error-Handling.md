@@ -1,4 +1,4 @@
-> Try following solutions, see if anything works for you. In any case, none of them are working feel free to ping me over my email [developerkp16@gmail.com](mailto:developerkp16@gmail.com)
+> _Try following solutions, see if anything works for you. In any case, none of them are working feel free to ping me over my email [developerkp16@gmail.com](mailto:developerkp16@gmail.com)_
 
 - [Test your internet connection](#test-your-internet-connection)
 - [Check YTS proxy manually](#check-yts-proxy-manually)
