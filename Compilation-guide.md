@@ -31,4 +31,4 @@ google_client_id_web = CLIENT_ID
 ./gradlew app:assembleDebug
 ```
 
-Note: If you get `google-service.json` not found error while compiling the project make sure to remove the Firebase Analytics dependency from `app\build.gradle.kts`.
+- If you get `google-service.json` not found error while compiling the project then you may need to create a new Firebase project, add this app & then place the `google-service.json` file in the right directory. Unfortunately, I can't send you mine because of security issues :)
