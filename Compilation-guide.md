@@ -16,6 +16,12 @@ git clone https://github.com/KaustubhPatange/Moviesy.git
 cd Moviesy && tar -xvzf art/module.tar.gz
 ```
 
+- This project uses Firebase Authentication (for purchase premium), Analytics & Crashlytics for gathering user usage info. So you need `google-service.json` to be present in the right folder. Unfortunately, I can't give you mine because of security issues but I've created a demo one.
+
+```
+copy art/debug.json app/google-service.json
+```
+
 - Add the following property to your local.properties file
   - Don't have TMDB API key you can create a new key from [here](https://developers.themoviedb.org/3/getting-started/introduction).
 
