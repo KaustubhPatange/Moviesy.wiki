@@ -4,6 +4,8 @@ The purchasing procedure is simple and easy to understand. Still, if you've any 
 
 ## Working Through
 
+### Step 1: Purchasing Premium
+
 - First, you need to install an external application **[PayMe](https://play.google.com/store/apps/details?id=com.kpstv.demopay)** from Google Play Store (_This is my product selling app from which user can view and buy my other products. **Moviesy** is a part of it_).
 
 <a target="_blank" href="https://play.google.com/store/apps/details?id=com.kpstv.demopay"><img height="60px" src="https://www.bing.com/th?id=OIP.aKVynFHWIEFwPyELkAdswQHaCS&pid=Api&rs=1"/></a>
@@ -22,4 +24,14 @@ The purchasing procedure is simple and easy to understand. Still, if you've any 
 
 <img src="https://androdevkit.files.wordpress.com/2020/08/pay3.png" width="320px"/>
 
-- You've completed your purchase but there is still one last step remaining i.e activating your account. So to do it, open Moviesy app _drawer menu > **Premium** > Purchase_.
+- You've completed your purchase but there is still one last step remaining to follow.
+
+___
+
+### Step 2: Activating premium
+
+Since there is no direct way to know if a purchase is unlocked from **PayMe** there is this additional step you need to follow.
+
+- Open the app & go to drawer menu > Premium > Purchase & select "Restore purchase". Make sure to choose the same account you've used when signing in to **PayMe** app. Once done your premium should be unlocked.
+
+<img src="https://androdevkit.files.wordpress.com/2021/08/restore-purchase.png" width="320px"/>
