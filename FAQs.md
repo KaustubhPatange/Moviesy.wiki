@@ -16,21 +16,10 @@ If such a case, instead of direct messaging me follow these steps!
 
 ### Q. "Send purchase report" option not working
 
-- In **Moviesy** app, go to _Settings > Account > Account Info_. Tap on it.
-- Select the account from which you've made the purchase.
-- It will now show some information related to your account, copy it, and follow the next step.
-- Send an email to me using the following template along with the account information you got from the above step.
+You must need at least `v2.0.1` version of the app for this method to be working. If not update the app from the [website](https://kaustubhpatange.github.io/Moviesy/).
 
-```
-To: developerkp16@gmail.com
+- Open the app & go to drawer menu > Premium > Purchase > Select "Restore purchase". Make sure to sign in with the same account you've used to purchase premium. Once done your premium should be unlocked.
 
-Subject: Moviesy payment error
+<img src="https://androdevkit.files.wordpress.com/2021/08/restore-purchase.png" width="320px"/>
 
-Message:
-I purchased premium content from your app but it's still not activated yet!
-Email: _email-through-which-your-purchased_
-Account key: _account-key-generated-from-above-step_
-Order Id (for g-pay): _your-GPay-order-Id (eg: GPA-123-45678***)_
-```
-
-- I will quickly reply to you as I see your email (if a verified purchase). Once you get my reply click again on the Purchase button in the app and your premium will be unlocked.
+- For any technical difficulty, let me know through developerkp16@gmail.com.
