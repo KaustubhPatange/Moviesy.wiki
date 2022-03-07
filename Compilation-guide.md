@@ -34,7 +34,7 @@ google_client_id_web = CLIENT_ID
 - Add the following property to your `rootProjectDir/key.properties` file
 
 ```
-signing.alias = alisa_name
+signing.alias = alias_name
 signing.storePassword = store_password
 signing.keyPassword = key_password
 signing.keyFile = path/to/file
