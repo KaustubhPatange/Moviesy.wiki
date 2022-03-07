@@ -22,13 +22,22 @@ cd Moviesy && tar -xvzf art/module.tar.gz
 copy art/debug.json app/google-service.json
 ```
 
-- Add the following property to your local.properties file
+- Add the following property to your `local.properties` file
   - Don't have TMDB API key you can create a new key from [here](https://developers.themoviedb.org/3/getting-started/introduction).
 
 ```
 tmdb_api_key = YOUR_API_KEY
 interstitial_ad_id = ADUNIT_ID
 google_client_id_web = CLIENT_ID
+```
+
+- Add the following property to your `rootProjectDir/key.properties` file
+
+```
+signing.alias = alisa_name
+signing.storePassword = store_password
+signing.keyPassword = key_password
+signing.keyFile = path/to/file
 ```
 
 - Run the build with the IDE or via Gradle.
